@@ -1,1 +1,3 @@
-# Fundamentos-de-programaci-n-DSM01A
+Primero se ejecuta el código que está en el archivo y cuando aparezca el menú se selecciona una opción ya sea 123 o 4 y va a solicitar información y se va a rellenar conforme sea una opción es la que es cotizador de productos en el que te va a pedir el nombre del producto el precio del producto y la cantidad del producto y te va a dar el ticket, la segunda opción es la de tarifas de museo en donde te va a pedir la edad Y si eres estudiante Y de esa misma te va a dar opciones.
+
+Cada vez que se termine la ejecución de un menú te va a dar la opción de intentar con otro O te puede salir utilizando el 0
